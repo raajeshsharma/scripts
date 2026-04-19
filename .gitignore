@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Archives
+*.tgz
+*.tar.gz
+*.zip
+
+# Google Cloud SDK
+/google-cloud-sdk/
+google-cloud-sdk-*.tar.gz
+
+# Misc
+.env
+.idea/
+*.swp
